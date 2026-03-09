@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kebijakan Privasi - Money Report</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --bg: #fafaf9;
+            --surface: #ffffff;
+            --text: #1c1917;
+            --text-secondary: #57534e;
+            --accent: #059669;
+            --accent-light: #d1fae5;
+            --border: #e7e5e4;
+            --radius: 12px;
+        }
+
+        body {
+            font-family: 'Plus Jakarta Sans', -apple-system, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .hero {
+            background: linear-gradient(135deg, #065f46 0%, #047857 50%, #059669 100%);
+            color: white;
+            padding: 3.5rem 1.5rem 3rem;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle at 30% 70%, rgba(255,255,255,0.06) 0%, transparent 50%),
+                        radial-gradient(circle at 70% 30%, rgba(255,255,255,0.04) 0%, transparent 50%);
+            pointer-events: none;
+        }
+
+        .hero-icon {
+            width: 56px;
+            height: 56px;
+            background: rgba(255,255,255,0.15);
+            border-radius: 16px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 1.25rem;
+            backdrop-filter: blur(10px);
+        }
+
+        .hero-icon svg {
+            width: 28px;
+            height: 28px;
+            stroke: white;
+            fill: none;
+            stroke-width: 2;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+        }
+
+        .hero h1 {
+            font-size: 1.75rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+            letter-spacing: -0.02em;
+            color: #ffffff;
+        }
+
+        .hero p {
+            font-size: 0.95rem;
+            color: #ffffff;
+        }
+
+        .container {
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 2rem 1.5rem 4rem;
+        }
+
+        .meta {
+            display: flex;
+            gap: 1.5rem;
+            padding: 1.25rem 0;
+            margin-bottom: 2rem;
+            border-bottom: 1px solid var(--border);
+            font-size: 0.85rem;
+            color: var(--text-secondary);
+        }
+
+        .meta span {
+            display: flex;
+            align-items: center;
+            gap: 0.4rem;
+        }
+
+        .meta svg {
+            width: 15px;
+            height: 15px;
+            stroke: var(--accent);
+            fill: none;
+            stroke-width: 2;
+        }
+
+        section {
+            margin-bottom: 2.25rem;
+        }
+
+        h2 {
+            font-size: 1.15rem;
+            font-weight: 700;
+            color: var(--text);
+            margin-bottom: 0.75rem;
+            letter-spacing: -0.01em;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        h2 .num {
+            background: var(--accent-light);
+            color: var(--accent);
+            font-size: 0.75rem;
+            font-weight: 700;
+            width: 26px;
+            height: 26px;
+            border-radius: 8px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        p {
+            color: var(--text-secondary);
+            font-size: 0.938rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .highlight-box {
+            background: var(--accent-light);
+            border-left: 3px solid var(--accent);
+            border-radius: 0 var(--radius) var(--radius) 0;
+            padding: 1rem 1.25rem;
+            margin: 1rem 0;
+        }
+
+        .highlight-box p {
+            color: #065f46;
+            font-weight: 500;
+            margin: 0;
+        }
+
+        .contact-card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 1.5rem;
+            margin-top: 1rem;
+        }
+
+        .contact-card a {
+            color: var(--accent);
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .contact-card a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem 1.5rem;
+            border-top: 1px solid var(--border);
+            font-size: 0.8rem;
+            color: var(--text-secondary);
+        }
+
+        @media (max-width: 480px) {
+            .hero { padding: 2.5rem 1.25rem 2rem; }
+            .hero h1 { font-size: 1.5rem; }
+            .container { padding: 1.5rem 1.25rem 3rem; }
+            .meta { flex-direction: column; gap: 0.5rem; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="hero">
+    <div class="hero-icon">
+        <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+    </div>
+    <h1>Kebijakan Privasi</h1>
+    <p>Money Report &#8212; Pencatatan Keuangan Pribadi</p>
+</div>
+
+<div class="container">
+    <div class="meta">
+        <span>
+            <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            Berlaku sejak: 9 Maret 2026
+        </span>
+        <span>
+            <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            com.kodelokal.moneyreport
+        </span>
+    </div>
+
+    <section>
+        <h2><span class="num">1</span> Pengantar</h2>
+        <p>Aplikasi Money Report ("Aplikasi") adalah aplikasi pencatatan keuangan pribadi yang dikembangkan oleh Kode Lokal ("Kami"). Kebijakan Privasi ini menjelaskan bagaimana kami menangani informasi sehubungan dengan penggunaan Aplikasi.</p>
+        <p>Kami menghargai dan menghormati privasi Anda. Aplikasi ini dirancang dengan prinsip mengutamakan privasi pengguna.</p>
+    </section>
+
+    <section>
+        <h2><span class="num">2</span> Data yang Disimpan</h2>
+        <p>Aplikasi menyimpan data pencatatan keuangan Anda, termasuk catatan pemasukan, pengeluaran, kategori transaksi, dan informasi keuangan lainnya yang Anda masukkan secara manual.</p>
+        <div class="highlight-box">
+            <p>Semua data disimpan secara lokal di perangkat Anda. Kami tidak mengumpulkan, mengirim, atau menyimpan data Anda ke server eksternal manapun.</p>
+        </div>
+    </section>
+
+    <section>
+        <h2><span class="num">3</span> Data yang Tidak Kami Kumpulkan</h2>
+        <p>Kami <strong>tidak</strong> mengumpulkan data pribadi seperti nama, alamat email, nomor telepon, lokasi, kontak, foto, atau informasi identitas lainnya. Kami juga tidak menggunakan cookies, pelacakan analitik, atau layanan pihak ketiga yang mengumpulkan data pengguna.</p>
+    </section>
+
+    <section>
+        <h2><span class="num">4</span> Penyimpanan &amp; Keamanan Data</h2>
+        <p>Seluruh data keuangan yang Anda catat disimpan secara lokal pada penyimpanan internal perangkat Anda. Keamanan data bergantung pada keamanan perangkat Anda sendiri. Kami menyarankan Anda untuk menggunakan kunci layar dan menjaga keamanan perangkat Anda.</p>
+        <p>Jika Anda menghapus Aplikasi, semua data yang tersimpan di dalamnya akan ikut terhapus secara permanen.</p>
+    </section>
+
+    <section>
+        <h2><span class="num">5</span> Berbagi Data dengan Pihak Ketiga</h2>
+        <p>Kami tidak membagikan, menjual, atau memindahkan data Anda kepada pihak ketiga manapun, karena kami tidak memiliki akses terhadap data yang tersimpan di perangkat Anda.</p>
+    </section>
+
+    <section>
+        <h2><span class="num">6</span> Privasi Anak-Anak</h2>
+        <p>Aplikasi ini tidak ditujukan untuk anak-anak di bawah usia 13 tahun. Kami tidak secara sengaja mengumpulkan informasi pribadi dari anak-anak, mengingat Aplikasi tidak mengumpulkan data pribadi apapun dari pengguna manapun.</p>
+    </section>
+
+    <section>
+        <h2><span class="num">7</span> Perubahan Kebijakan Privasi</h2>
+        <p>Kami dapat memperbarui Kebijakan Privasi ini dari waktu ke waktu. Perubahan akan diterbitkan pada halaman ini dengan tanggal berlaku yang diperbarui. Kami menyarankan Anda untuk meninjau halaman ini secara berkala.</p>
+    </section>
+
+    <section>
+        <h2><span class="num">8</span> Hubungi Kami</h2>
+        <p>Jika Anda memiliki pertanyaan atau saran mengenai Kebijakan Privasi ini, jangan ragu untuk menghubungi kami:</p>
+        <div class="contact-card">
+            <p><strong>Kode Lokal</strong></p>
+            <p>Email: <a href="mailto:cs&#64;kodelokal.id">cs&#64;kodelokal.id</a></p>
+        </div>
+    </section>
+</div>
+
+<footer>
+    &copy; 2026 Kode Lokal. Semua hak dilindungi.
+</footer>
+
+</body>
+</html>
